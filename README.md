@@ -1,5 +1,7 @@
 # VeriStack AI 🧠
 
+![VeriStack Demo](demo.gif)
+
 VeriStack AI is an advanced, autonomous Multi-Agent System designed for **Verified Technical Q&A and Fact-Checking**. It bypasses standard LLM hallucinations and knowledge cutoffs by actively researching the live web, breaking down information into atomic claims, and independently verifying each claim against authoritative sources before synthesizing a final answer.
 
 ## ✨ Features
