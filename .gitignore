@@ -1,0 +1,35 @@
+# Python / Backend
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+.env
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+.npm/
+
+# OS / Tools
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Exclude docs as requested
+docs/
+
+# Temporary / Output files
+output.json
+test.json
+*.log
